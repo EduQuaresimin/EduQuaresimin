@@ -1,5 +1,31 @@
 <h1 align="center">Hello there! I'm Eduardo 👋</h1>
-<div align="center">I'm 27 years old, from Brusque, Brazil, and now live in Costa da Caparica, Portugal. I'm a PC building enthusiast and I take it as a hobby. I have 9 years of experience in the IT area and today I'm working as QA Engineer at Mindera. My learning focus right now is on Cypress, but I'm looking to learn more about this area every day. Connect with me and may the force be with you!</div>
+<div align="center">
+  <p>
+    I'm 29 years old, originally from Brusque, Brazil, and now living in
+    Costa da Caparica, Portugal. I'm a PC building enthusiast and enjoy
+   exploring new technologies in my spare time.
+  </p>
+
+  <p>
+    I have around 10 years of experience in IT and nearly
+    <strong>5 years in Software Quality Assurance</strong>.
+    I'm currently working as a Senior QA Engineer at
+    <strong>WPP Enterprise Solutions</strong> and I'm
+    <strong>ISTQB certified</strong>.
+  </p>
+
+  <p>
+    My main technical focus is on test automation with
+    <strong>Playwright using TypeScript</strong>.
+    I'm also exploring <strong>AI-powered software development, AI agents</strong>
+    and new ways to improve software quality and automation.
+    I'm always looking to learn something new every day.
+  </p>
+  
+  <p>
+    Connect with me, and may the Force be with you!
+  </p>
+</div>
 
 <br>
 
@@ -12,46 +38,11 @@
 
 <h3>👨🏻‍💻 About Me:</h3>
 
-- 🔭 I'm working as QAE Automation Consultant at Oracle
-- 📖 Studying automated tests
-- 😄 Pronouns: He / His
+- 🔭 I'm working as Senior QA Engineer at WPP Enterprise Solutions
+- 📖 Learning everyday about AI
 - 🕹️ Favorite Game: The Elder Scrolls V: Skyrim
-- 💥 Fun fact: I enjoy playing D&D and I'm a big Star Wars fan
+- 💥 Fun fact: You will probably find me on a mosh pit on metal concerts
   
-<h3 align="left">🔧 Languages and Tools:</h3>
-<p align="left"> 
- <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> 
-   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> 
- </a>	
- <a href="https://www.typescriptlang.org/" target="_blank"> 
-   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> 
- </a>
- <a href="https://www.w3schools.com/css/" target="_blank"> 
-   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> 
- </a>
- <a href="https://www.w3.org/html/" target="_blank"> 
-   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> 
- </a> 
- <a href="https://nodejs.org/en/" target="_blank"> 
-   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> 
- </a>
- <a href="https://www.cypress.io/" target="_blank"> 
-   <img src="https://github.com/gilbarbara/logos/blob/main/logos/cypress-icon.svg" alt="cypress" width="40" height="40"/> 
- </a>
- <a href="https://heroku.com" target="_blank" rel="noreferrer"> 
-   <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> 
- </a>
- <a href="https://postman.com" target="_blank" rel="noreferrer"> 
-   <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> 
- </a>
- <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> 
-   <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> 
- </a> 
- <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> 
-   <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> 
- </a>
-</p>
-
 <h3 align="left">📡 Connect with me:</h3>
  <a href="https://www.linkedin.com/in/eduardo-quaresimin/" target="_blank">
    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
